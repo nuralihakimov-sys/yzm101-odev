@@ -2,7 +2,7 @@
 
 * **Öğrenci Adı Soyadı:** Nurali Hakimov
 * **Öğrenci Numarası:** 250411107
-* **Seçilen Senaryo:** ATM Para Çekme
+* **Seçilen Senaryo:** Senaryo 'A' -- ATM Para Çekme
 
 ## 1. Problem Tanımı ve Süreç
 Bu sistem, kullanıcının ATM'den para çekme sürecini modeller. Kullanıcının kartını takmasıyla başlar, en fazla 3 deneme hakkı tanınarak PIN doğrulaması yapar, PIN doğruysa talep edilen tutar ile bakiye kontrolü gerçekleştirir, bakiye yeterliyse parayı ve kartı teslim ederek süreci tamamlar.
